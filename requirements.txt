@@ -1,0 +1,14 @@
+# BGE-M3 RAG backend dependencies
+# Install into a Python 3.10+ virtual environment:
+#   python -m venv .venv
+#   .venv\Scripts\activate        # Windows
+#   source .venv/bin/activate     # macOS/Linux
+#   pip install -r requirements.txt
+#
+# The BGE-M3 model itself is NOT bundled. Download BAAI/bge-m3 separately
+# (https://huggingface.co/BAAI/bge-m3) and set "model_path" in rag.config.json.
+
+numpy
+flask
+hnswlib
+FlagEmbedding

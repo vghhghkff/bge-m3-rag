@@ -1,0 +1,16 @@
+{
+  "data_dir": "./memory-data",
+  "model_path": "./bge-m3-model",
+  "sessions_dir": "~/.dsh/sessions",
+  "python_exe": "",
+  "targets": [],
+  "search": {
+    "w_trigram": 0.1,
+    "w_bigram": 0.1,
+    "dense_gate": 0.5,
+    "assistant_boost": 0.2,
+    "colbert_top": 5,
+    "colbert_alpha": 0.5,
+    "date_filter": true
+  }
+}
